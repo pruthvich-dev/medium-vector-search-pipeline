@@ -29,14 +29,13 @@ create_pinecone_index ---------------------------------/
 
 ## Running it
 
-1. Start Airflow with the included `docker-compose.yaml`:
+1. Start Airflow with the included `docker-compose.yaml`. It installs `sentence-transformers` and `pinecone` automatically:
    ```
    docker compose up
    ```
 2. In the Airflow UI, go to **Admin > Variables** and add a variable named `pinecone_api_key` with your Pinecone API key.
-3. Make sure the Airflow environment has the `sentence-transformers` and `pinecone` Python packages installed.
-4. Trigger the `Medium_to_Pinecone` DAG. The search results from the test query appear in the logs of the last task.
-
+3. Trigger the `Medium_to_Pinecone` DAG. The search results from the test query appear in the logs of the last task.
+   
 ## Repository structure
 
 ```
